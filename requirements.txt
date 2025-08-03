@@ -1,0 +1,9 @@
+python-dotenv
+huggingface-hub
+moviepy
+gtts
+selenium
+tenacity
+pillow
+numpy
+
